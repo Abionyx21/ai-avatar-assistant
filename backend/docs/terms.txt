@@ -1,0 +1,30 @@
+**Terms and Conditions**
+
+1. **Acceptance of Terms**
+   By using this service, users agree to follow all rules and policies stated in this document.
+
+2. **User Responsibilities**
+   Users must provide accurate information and must not misuse the system.
+   Sharing account credentials is strictly prohibited.
+
+3. **Usage Policy**
+   The service must not be used for illegal activities, harmful behavior, or unauthorized access attempts.
+
+4. **Refund Policy**
+   Users can request a refund within 7 days of purchase.
+   Refund requests after 7 days will not be accepted.
+
+5. **Privacy Policy**
+   User data is stored securely and will not be shared with third parties without consent.
+
+6. **Account Suspension**
+   Accounts may be suspended or terminated if any policy violations are detected.
+
+7. **Service Availability**
+   We do not guarantee uninterrupted service and may perform maintenance at any time.
+
+8. **Changes to Terms**
+   We reserve the right to update these terms at any time. Continued use means acceptance of updated terms.
+
+9. **Contact Information**
+   For support, contact: [support@example.com](mailto:support@example.com)
