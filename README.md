@@ -1,4 +1,4 @@
 ﻿# AI Avatar Assistant
 ## Demo
 
-![Demo](screenshot.jpeg)
+![Demo](ai%20avatar%20agent.jpeg)
